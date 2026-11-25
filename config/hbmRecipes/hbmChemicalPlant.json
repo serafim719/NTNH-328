@@ -33,6 +33,26 @@
       "named": true
     },
     {
+      "name": "Каталитическое разложение пероксида водорода",
+      "inputItem": [
+        ["dict","plateIron"]
+      ],
+      "inputFluid": [
+        ["PEROXIDE",1000]
+      ],
+      "outputFluid": [
+        ["OXYGEN_GAS",500],
+        ["WATER",500]
+      ],
+      "outputItem": [
+        ["single",["hbm:item.plate_iron"]]
+      ],
+      "duration": 20,
+      "power": 100,
+      "icon": ["hbm:item.fluid_icon",1,35],
+      "named": true
+    },
+    {
       "name": "chem.helium3",
       "inputItem": [
         ["item","hbm:tile.moon_turf"]
@@ -62,8 +82,8 @@
         ["dict","dustFluorite"]
       ],
       "inputFluid": [
-        ["PETROLEUM",1000],
-        ["UNSATURATEDS",500]
+        ["PETROLEUM",1000,1],
+        ["UNSATURATEDS",500,1]
       ],
       "outputFluid": [
         ["PERFLUOROMETHYL",1000]
@@ -230,7 +250,7 @@
       "name": "chem.deicer",
       "inputFluid": [
         ["GAS",100],
-        ["HYDROGEN",50]
+        ["HYDROGEN_GAS",50]
       ],
       "outputItem": [
         ["single",["hbm:item.fuel_additive",1,1]]
@@ -609,6 +629,25 @@
       ],
       "duration": 400,
       "power": 10000
+    },
+    {
+      "name": "Выращивание кристаллов GaAs",
+      "inputItem": [
+        ["dict","ingotArsenic",1],
+        ["dict","ingotGallium",1]
+      ],
+      "inputFluid": [
+        ["ARGON",1000,3]
+      ],
+      "outputItem": [
+        ["single",["hbm:item.billet_gaas",4]]
+      ],
+      "outputFluid": [
+        ["ARGON",950]
+      ],
+      "duration": 200,
+      "power": 5000,
+      "named": true
     },
     {
       "name": "chem.kevlar",
@@ -1265,7 +1304,7 @@
     {
       "name": "chem.hcl",
       "inputFluid": [
-        ["HYDROGEN",500],
+        ["HYDROGEN_GAS",500],
         ["CHLORINE",500]
       ],
       "outputFluid": [
@@ -1548,12 +1587,12 @@
       "power": 80000
     },
     {
-      "name": "gematite",
+      "name": "Восстановление железа",
       "inputItem": [
         ["item","hbm:tile.stone_resource",1,2]
       ],
       "inputFluid": [
-        ["HYDROGEN",6000]
+        ["HYDROGEN_GAS",6000]
       ],
       "outputItem": [
         ["single",["hbm:item.powder_iron",2]]
@@ -1562,7 +1601,9 @@
         ["SPENTSTEAM",9000]
       ],
       "duration": 300,
-      "power": 40000
+      "power": 40000,
+      "icon": ["hbm:tile.stone_resource",1,2],
+      "named": true
     },
     {
       "name": "chem.sponge",

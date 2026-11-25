@@ -10,5 +10,41 @@
     "symbol": "OXIDIZER",
     "texture": "custom_water",
     "temperature": 20
+  },
+  "BROMINE_SOLUTION": {
+    "name": "Раствор брома",
+    "id": 1001,
+    "color": 10824234,
+    "tint": 10824234,
+    "p": 1,
+    "f": 0,
+    "r": 2,
+    "symbol": "ACID",
+    "texture": "custom_water",
+    "temperature": 20
+  },
+  "OXYGEN_GAS": {
+    "name": "Газообразный кислород",
+    "id": 1002,
+    "color": 14807039,
+    "tint": 10079487,
+    "p": 0,
+    "f": 0,
+    "r": 0,
+    "symbol": "OXIDIZER",
+    "texture": "custom_gas",
+    "temperature": 20
+  },
+  "HYDROGEN_GAS": {
+    "name": "Газообразный водород",
+    "id": 1003,
+    "color": 15780595,
+    "tint": 15780595,
+    "p": 0,
+    "f": 4,
+    "r": 0,
+    "symbol": "NONE",
+    "texture": "custom_gas",
+    "temperature": 20
   }
 }

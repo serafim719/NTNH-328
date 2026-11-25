@@ -1798,13 +1798,13 @@
       "duration": 40
     },
     {
-      "inputFluid": ["HYDROGEN",500],
+      "inputFluid": ["HYDROGEN_GAS",500],
       "inputItem": ["dict","gemCoal"],
       "outputFluid": ["HEAVYOIL",1000],
       "duration": 100
     },
     {
-      "inputFluid": ["HYDROGEN",500],
+      "inputFluid": ["HYDROGEN_GAS",500],
       "inputItem": ["dict","dustCoal"],
       "outputFluid": ["HEAVYOIL",1000],
       "duration": 100
@@ -1834,7 +1834,7 @@
     },
     {
       "inputFluid": ["GAS",12000],
-      "outputFluid": ["HYDROGEN",8000],
+      "outputFluid": ["HYDROGEN_GAS",8000],
       "outputItem": ["hbm:item.ingot_graphite"],
       "duration": 60
     },

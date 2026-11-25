@@ -1,20 +1,20 @@
 {
   "recipes": [
     {
-      "input": ["HEAVYWATER",2000],
-      "output1": ["DEUTERIUM",200],
-      "output2": ["OXYGEN",200],
+      "input": ["HEAVYWATER",1000],
+      "output1": ["DEUTERIUM",1000],
+      "output2": ["OXYGEN_GAS",500],
       "duration": 10
     },
     {
-      "input": ["WATER",2000],
-      "output1": ["HYDROGEN",200],
-      "output2": ["OXYGEN",200],
+      "input": ["WATER",1000],
+      "output1": ["HYDROGEN_GAS",1000],
+      "output2": ["OXYGEN_GAS",500],
       "duration": 10
     },
     {
       "input": ["HCL",1000],
-      "output1": ["HYDROGEN",500],
+      "output1": ["HYDROGEN_GAS",500],
       "output2": ["CHLORINE",500],
       "duration": 40
     },
@@ -63,8 +63,8 @@
     },
     {
       "input": ["BRINE",400],
-      "output1": ["HYDROGEN",200],
-      "output2": ["OXYGEN",200],
+      "output1": ["HYDROGEN_GAS",200],
+      "output2": ["OXYGEN_GAS",200],
       "byproducts": [
         ["hbm:item.powder_sodium",2]
       ],
@@ -98,7 +98,7 @@
     {
       "input": ["COPPERSULFATE",200],
       "output1": ["NONE",0],
-      "output2": ["OXYGEN",50],
+      "output2": ["OXYGEN_GAS",50],
       "byproducts": [
         ["hbm:item.powder_copper",2],
         ["hbm:item.sulfur",2]
@@ -107,7 +107,7 @@
     },
     {
       "input": ["LITHCARBONATE",1000],
-      "output1": ["OXYGEN",12000],
+      "output1": ["OXYGEN_GAS",12000],
       "output2": ["NONE",0],
       "byproducts": [
         ["hbm:item.powder_lithium"],

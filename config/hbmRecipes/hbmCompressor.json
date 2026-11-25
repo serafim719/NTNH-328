@@ -1,0 +1,32 @@
+{
+  "recipes": [
+    {
+      "input": ["PETROLEUM",2000],
+      "output": ["PETROLEUM",2000,1]
+    },
+    {
+      "input": ["PETROLEUM",2000,1],
+      "output": ["LPG",1000]
+    },
+    {
+      "input": ["BLOOD",1000,3],
+      "output": ["HEAVYOIL",250]
+    },
+    {
+      "input": ["PERFLUOROMETHYL",1000],
+      "output": ["PERFLUOROMETHYL",1000,1]
+    },
+    {
+      "input": ["HYDROGEN_GAS", 1000, 2],
+      "output": ["HYDROGEN", 250, 0]
+    },
+    {
+      "input": ["OXYGEN_GAS", 1000, 2],
+      "output": ["OXYGEN", 250, 0]
+    },
+    {
+      "input": ["PERFLUOROMETHYL",1000,1],
+      "output": ["PERFLUOROMETHYL_COLD",1000]
+    }
+  ]
+}

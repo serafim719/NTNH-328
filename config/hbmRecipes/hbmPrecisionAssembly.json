@@ -37,6 +37,56 @@
       "nameWrapper": "precass.recycle"
     },
     {
+      "name": "6234624",
+      "inputItem": [
+        ["dict","billetGalliumArsenide",1]
+      ],
+      "inputFluid": [
+        ["BROMINE_SOLUTION",100]
+      ],
+      "outputItem": [
+        [
+          "multi",
+          [["hbm:item.circuit",1,5],1.0,70],
+          [["hbm:item.broken_item",1,0,"{itemID:\"hbm:item.circuit\",itemMeta:5}"],1.0,30]
+        ]
+      ],
+      "duration": 100,
+      "power": 10000
+    },
+    {
+      "name": "623424",
+      "inputItem": [
+        ["dict","billetGalliumArsenide",1]
+      ],
+      "inputFluid": [
+        ["HGAS",100]
+      ],
+      "outputItem": [
+        [
+          "multi",
+          [["hbm:item.circuit",1,5],1.0,95],
+          [["hbm:item.broken_item",1,0,"{itemID:\"hbm:item.circuit\",itemMeta:5}"],1.0,05]
+        ]
+      ],
+      "duration": 100,
+      "power": 10000
+    },
+    {
+      "name": "precass.billet gaas",
+      "inputItem": [
+        ["nbt","hbm:item.broken_item",1,0,"{itemID:\"hbm:item.circuit\",itemMeta:5}"]
+      ],
+      "outputItem": [
+        ["single",["hbm:item.nugget_gaas",4],1.0],
+        ["single",["hbm:item.nugget_gaas",1],0.2]
+      ],
+      "duration": 50,
+      "power": 1000,
+      "icon": ["hbm:item.broken_item",1,0,"{itemID:\"hbm:item.circuit\",itemMeta:5}"],
+      "nameWrapper": "precass.recycle"
+    },
+    {
       "name": "precass.chip",
       "inputItem": [
         ["item","hbm:item.circuit",2,4],
@@ -79,11 +129,7 @@
       "inputItem": [
         ["item","hbm:item.circuit",4,5],
         ["dict","wireFineGold",12],
-        ["item","hbm:item.plate_polymer",16],
-        ["dict","dustBromine",1]
-      ],
-      "inputFluid": [
-        ["WATER",500]
+        ["item","hbm:item.plate_polymer",16]
       ],
       "outputItem": [
         [

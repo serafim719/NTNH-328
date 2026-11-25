@@ -176,17 +176,6 @@
       ]
     },
     {
-      "outputType": "OXYHYDROGEN",
-      "recipes": [
-        {
-          "duration": 50,
-          "outputAmount": 1000,
-          "input1": ["HYDROGEN",500],
-          "input2": ["OXYGEN",500]
-        }
-      ]
-    },
-    {
       "outputType": "TEA",
       "recipes": [
         {
@@ -377,12 +366,6 @@
         {
           "duration": 20,
           "outputAmount": 1000,
-          "input1": ["WATER",1500],
-          "solidInput": ["dict","dustBromine"]
-        },
-        {
-          "duration": 20,
-          "outputAmount": 1000,
           "input1": ["WATER",1000],
           "input2": ["PETROLEUM",100],
           "solidInput": ["dict","dustSulfur"]
@@ -398,6 +381,17 @@
           "input1": ["PHEROMONE",1500],
           "input2": ["BLOOD",500],
           "solidInput": ["item","hbm:item.pill_herbal"]
+        }
+      ]
+    },
+    {
+      "outputType": "BROMINE_SOLUTION",
+      "recipes": [
+        {
+          "duration": 10,
+          "outputAmount": 1000,
+          "input1": ["WATER",1000],
+          "solidInput": ["dict","dustBromine"]
         }
       ]
     },
