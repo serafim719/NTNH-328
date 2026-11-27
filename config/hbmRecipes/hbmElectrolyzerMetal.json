@@ -297,7 +297,7 @@
       "output2": ["Lead",32],
       "byproducts": [
         ["hbm:item.powder_lithium_tiny",3],
-        ["hbm:item.sulfur",2]
+        ["hbm:item.nugget_arsenic",1]
       ],
       "duration": 600
     },
@@ -835,7 +835,7 @@
       "output2": ["Lead",144],
       "byproducts": [
         ["hbm:item.powder_lithium_tiny",3],
-        ["hbm:item.nugget_mercury",2]
+        ["hbm:item.nugget_arsenic",2]
       ],
       "duration": 600
     },
@@ -883,7 +883,8 @@
       "output1": ["Lead",432],
       "output2": ["Gold",144],
       "byproducts": [
-        ["hbm:item.powder_lithium_tiny",3]
+        ["hbm:item.powder_lithium_tiny",3],
+        ["hbm:item.nugget_arsenic",1]
       ],
       "duration": 600
     },

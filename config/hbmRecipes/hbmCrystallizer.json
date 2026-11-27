@@ -6562,10 +6562,17 @@
     },
     {
       "duration": 100,
-      "fluid": ["RADIOSOLVENT",100],
+      "fluid": ["SOLVENT",100],
       "input": ["item","hbm:item.scrap_oil",16],
       "output": ["hbm:item.nugget_arsenic"],
-      "productivity": 0.30000001192092896
+      "productivity": 0.31000001192092896
+    },
+    {
+      "duration": 100,
+      "fluid": ["SOLVENT",100],
+      "input": ["item","hbm:item.powder_ash",4],
+      "output": ["hbm:item.nugget_arsenic"],
+      "productivity": 0.05000001192092896
     },
     {
       "duration": 100,
