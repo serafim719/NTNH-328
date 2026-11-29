@@ -886,12 +886,11 @@
     {
       "name": "chem.coltancleaning",
       "inputItem": [
-        ["dict","dustColtan",2],
-        ["dict","dustCoal"]
+        ["dict","dustColtan",2]
       ],
       "inputFluid": [
         ["PEROXIDE",250],
-        ["HYDROGEN",500]
+        ["SULFURIC_ACID",500]
       ],
       "outputItem": [
         ["single",["hbm:item.powder_coltan"]],
@@ -911,8 +910,8 @@
         ["dict","dustFluorite"]
       ],
       "inputFluid": [
-        ["GAS",1000],
-        ["OXYGEN",500]
+        ["WATER",1000],
+        ["SULFURIC_ACID",500]
       ],
       "outputFluid": [
         ["PAIN",1000]
@@ -1218,7 +1217,7 @@
       ],
       "outputItem": [
         ["single",["hbm:item.powder_nickel",2]],
-        ["single",["hbm:item.powder_copper",2]]
+        ["single",["hbm:item.powder_copper",1]]
       ],
       "outputFluid": [
         ["COPPERSULFATE",200]
@@ -1226,6 +1225,23 @@
       "duration": 50,
       "power": 100,
       "icon": ["hbm:item.fluid_icon",1,190]
+    },
+    {
+      "name": "chem.ironsulf",
+      "inputFluid": [
+        ["HEMATITE_SOLUTION",500]
+      ],
+      "outputItem": [
+        ["single",["hbm:item.powder_nickel",3]],
+        ["single",["hbm:item.powder_iron",2]],
+        ["single",["hbm:item.powder_cobalt",1]]
+      ],
+      "outputFluid": [
+        ["WATER",500]
+      ],
+      "duration": 50,
+      "power": 100,
+      "icon": ["hbm:item.fluid_icon",1,1004]
     },
     {
       "name": "chem.uraniumbromide",

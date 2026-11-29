@@ -7660,13 +7660,6 @@
       "productivity": 0.0
     },
     {
-      "duration": 100,
-      "fluid": ["REDMUD",75],
-      "input": ["item","hbm:item.powder_calcium"],
-      "output": ["hbm:item.powder_cement",8],
-      "productivity": 0.10000000149011612
-    },
-    {
       "duration": 200,
       "fluid": ["KMnO4",250],
       "input": ["item","hbm:item.bedrock_ore",1,1570],

@@ -1,43 +1,137 @@
 {
   "recipes": [
     {
-      "wafer": [
-        ["item","hbm:item.circuit",8,8],
-        ["item","hbm:item.ingot_tcalloy",1]
-      ],
-      "pcb": [
+      "name": "vacuumcircuit.processt1",
+      "inputItem": [
+        ["item","hbm:item.circuit",4,10],
+        ["item","hbm:item.ingot_tcalloy",1],
         ["item","hbm:item.circuit",12,9],
-        ["item","hbm:item.circuit",64,1]
+        ["item","hbm:item.circuit",32,1],
+        ["dict","ingotRubber",16]
       ],
-      "output": ["hbm:item.circuit",1,23],
+      "inputFluid": [
+        ["PERFLUOROMETHYL_COLD",4000],
+        ["ELBOWGREASE",4000]
+      ],
+      "outputItem": [
+        [
+          "multi",
+          [["hbm:item.circuit",1,23],1.0,99],
+          [["hbm:item.circuit",1,9],1.0,01]
+        ]
+      ],
       "duration": 400,
-      "consumption": 2500
+      "power": 2500,
+      "blueprintpool": "528.tcalloy"
     },
     {
-      "wafer": [
-        ["item","hbm:item.circuit",32,7],
-        ["item","hbm:item.circuit",8,11]
+      "name": "vacuumcircuit.processt2",
+      "inputItem": [
+        ["item","hbm:item.circuit",24,7],
+        ["item","hbm:item.circuit",8,11],
+        ["item","hbm:item.circuit",16,14],
+        ["item","hbm:item.circuit",2,23],
+        ["dict","ingotAnyHardPlastic",8]
       ],
-      "pcb": [
-        ["item","hbm:item.circuit",24,14],
-        ["item","hbm:item.circuit",2,23]
+      "inputFluid": [
+        ["PERFLUOROMETHYL_COLD",4000],
+        ["ELBOWGREASE",4000],
+        ["BROMINE_SOLUTION",1000]
       ],
-      "output": ["hbm:item.circuit",1,24],
+      "outputItem": [
+       [
+          "multi",
+          [["hbm:item.circuit",1,24],1.0,99],
+          [["hbm:item.circuit",1,9],1.0,01]
+        ]
+      ],
       "duration": 4000,
-      "consumption": 25000
+      "power": 25000,
+      "blueprintpool": "528.controller"
     },
     {
-      "wafer": [
-        ["item","hbm:item.circuit",24,21],
-        ["item","hbm:item.circuit",3,24]
-      ],
-      "pcb": [
+      "name": "vacuumcircuit.processt3",
+      "inputItem": [
+        ["item","hbm:item.circuit",16,21],
+        ["item","hbm:item.circuit",3,24],
         ["item","hbm:item.circuit",12,12],
-        ["item","hbm:item.circuit",36,28]
+        ["item","hbm:item.circuit",24,28],
+        ["item","hbm:item.part_generic",2,3]
       ],
-      "output": ["hbm:item.circuit",1,25],
+      "inputFluid": [
+        ["COOLANT",4000],
+        ["HYDROGEN",8000],
+        ["FLUORINE",4000]
+      ],
+      "outputItem": [
+       [
+          "multi",
+          [["hbm:item.circuit",1,25],1.0,99],
+          [["hbm:item.circuit",1,9],1.0,01]
+        ]
+      ],
       "duration": 40000,
-      "consumption": 250000
+      "power": 250000,
+      "blueprintpool": "528.SEX"
+    },
+    {
+      "name": "circuit18",
+      "inputItem": [
+        ["item","hbm:item.circuit",8,19],
+        ["item","hbm:item.circuit",24,7],
+        ["item","hbm:item.circuit",8,21],
+        ["item","hbm:item.circuit",32,3],
+        ["dict","ingotAnyHardPlastic",8],
+        ["dict","wireFineLead",32]
+      ],
+      "inputFluid": [
+        ["HELIUM4",4000,2],
+        ["FLUORINE",2000,2],
+        ["POLYTHYLENE",1000,2]
+      ],
+      "outputItem": [
+       [
+          "multi",
+          [["hbm:item.circuit",1,18],1.0,75],
+          [["hbm:item.broken_item",1,0,"{itemID:\"hbm:item.circuit\",itemMeta:18}"],1.0,25]
+        ]
+      ],
+      "duration": 600,
+      "power": 1000000,
+      "blueprintpool": "528.NEE"
+    },
+    {
+      "name": "water",
+      "inputItem": [
+        ["nbt","hbm:item.maraca"]
+      ],
+      "outputItem": [
+        ["single",["ae2fc:fluid_storage.infinity.water"],1.0]
+      ],
+      "duration": 3600,
+      "power": 1000000
+    },
+    {
+      "name": "insert_cmb",
+      "inputItem": [
+        ["dict","plateSextupleCMBSteel",8],
+        ["item","hbm:item.insert_xsapi",1]
+      ],
+      "inputFluid": [
+        ["COOLANT",16000,5],
+        ["NEON",16000,5]
+      ],
+      "outputItem": [
+        [
+          "multi",
+          [["hbm:item.insert_cmb",1],1.0,50],
+          [["hbm:item.insert_xsapi",1],1.0,49],
+          [["hbm:item.parts_legendary",1,1],1.0,01]
+        ]
+      ],
+      "duration": 36000,
+      "power": 10000000,
+      "blueprintpool": "528.cmb"
     }
   ]
 }

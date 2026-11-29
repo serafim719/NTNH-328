@@ -11,11 +11,6 @@
       "byproduct": ["NAPHTHA_COKER",490]
     },
     {
-      "input": ["REDMUD",450],
-      "output": ["minecraft:iron_ingot"],
-      "byproduct": ["MERCURY",50]
-    },
-    {
       "input": ["RECLAIMED",5800],
       "output": ["hbm:item.coke",1,2],
       "byproduct": ["NAPHTHA_COKER",580]

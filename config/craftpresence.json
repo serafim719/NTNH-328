@@ -11,9 +11,9 @@
     "detectBiomeData": true,
     "detectDimensionData": true,
     "detectWorldData": true,
-    "clientId": "1368022831618854922",
-    "defaultIcon": "discord",
-    "enableJoinRequests": true,
+    "clientId": "1575817977721389057",
+    "defaultIcon": "__2026-11-12_15-05-52",
+    "enableJoinRequests": false,
     "preferredClientLevel": 3,
     "resetTimeOnInit": false,
     "autoRegister": false
@@ -31,76 +31,16 @@
     "dimensionData": {
       "default": {
         "textOverride": "In the {dimension.name}"
-      },
-      "overworld": {
-        "textOverride": "On Kerbin (Earth)",
-        "iconOverride": "kerbin"
-      },
-      "earth": {
-        "textOverride": "On Kerbin (Earth)",
-        "iconOverride": "kerbin"
-      },
-      "mun": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "mun"
-      },
-      "minmus": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "minmus"
-      },
-      "duna": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "duna"
-      },
-      "moho": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "moho"
-      },
-      "dres": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "dres"
-      },
-      "eve": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "eve"
-      },
-      "ike": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "ike"
-      },
-      "laythe": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "laythe"
-      },
-      "tekto": {
-        "textOverride": "On the {dimension.name}",
-        "iconOverride": "tekto"
-      },
-      "orbit": {
-        "textOverride": "In Orbit",
-        "iconOverride": "orbit"
-      },
-      "the_nether": {
-        "textOverride": "In the Nether",
-        "iconOverride": "nether"
-      },
-      "the_end": {
-        "textOverride": "In the End",
-        "iconOverride": "end"
       }
     }
   },
   "serverSettings": {
     "fallbackServerIcon": "default",
-    "fallbackServerName": "NTNH Server",
-    "fallbackServerMotd": "Nuclear Tech: New Horizons",
+    "fallbackServerName": "Minecraft Server",
+    "fallbackServerMotd": "A Minecraft Server",
     "serverData": {
       "default": {
         "textOverride": "Playing on {server.motd.raw}"
-      },
-      "5.252.21.11": {
-        "textOverride": "On the Balefire - Official NTNH SMP",
-        "iconOverride": "default"
       }
     },
     "pingRateInterval": 5,
@@ -111,13 +51,13 @@
       "textOverride": "In the Main Menu"
     },
     "loadingData": {
-      "textOverride": "Loading Nuclear Tech: New Horizons..."
+      "textOverride": "Loading..."
     },
     "lanData": {
       "textOverride": "Playing on a LAN Server"
     },
     "singleplayerData": {
-      "textOverride": "Playing Singleplayer - {world.name}"
+      "textOverride": "Playing Singleplayer"
     },
     "realmData": {
       "textOverride": "Playing on {server.motd.raw}"
@@ -130,7 +70,7 @@
     "formatWords": true,
     "debugMode": false,
     "verboseMode": false,
-    "refreshRate": 5,
+    "refreshRate": 2,
     "allowPlaceholderPreviews": false,
     "guiSettings": {
       "fallbackGuiIcon": "unknown",
@@ -141,7 +81,7 @@
       }
     },
     "itemMessages": {
-      "default": "Holding {item.main_hand.message}"
+      "default": "Holding {item.message.holding}"
     },
     "entitySettings": {
       "fallbackEntityIcon": "unknown",
@@ -168,7 +108,7 @@
     "stripTranslationColors": false,
     "stripTranslationFormatting": false,
     "stripExtraGuiElements": false,
-    "configKeyCode": 113
+    "configKeyCode": 209
   },
   "displaySettings": {
     "presenceData": {
@@ -180,39 +120,30 @@
       "partyPrivacy": 1,
       "details": "{getFirst(menu.message, dimension.message)}",
       "detailsUrl": "",
-      "gameState": "{getOrDefault(server.message, custom.world_info)} | {custom.player_info_health}",
+      "gameState": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
       "gameStateUrl": "",
-      "appName": "",
-      "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
+      "appName": "NTNH-328",
+      "largeImageKey": "iron",
       "largeImageText": "{getFirst(menu.message, dimension.message)}",
       "largeImageUrl": "",
-      "smallImageKey": "discord",
-      "smallImageText": "Nuclear Tech: New Horizons",
+      "smallImageKey": "{getFirst(server.icon, pack.icon)}",
+      "smallImageText": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
       "smallImageUrl": "",
       "startTimestamp": "{data.general.time}",
       "endTimestamp": "",
-      "buttons": {
-        "default": {
-          "label": "Nuclear Tech: New Horizons",
-          "url": "https://ntnewhorizons.com"
-        },
-        "secondary": {
-          "label": "Download on GitHub",
-          "url": "https://github.com/NTNewHorizons/NTNH/releases/latest"
-        }
-      }
+      "buttons": {}
     },
     "dynamicIcons": {},
     "dynamicVariables": {
       "mods": "{general.mods} Mod(s)",
       "player_info_coordinate": "At {player.position.x}, {player.position.z}",
       "players": "{server.players.current} / {server.players.max} Players",
-      "player_info_in": "({custom.player_info_health})",
+      "player_info_in": "({custom.player_info.health})",
       "player_info_items": "Items: {item.main_hand.message}",
       "player_info_out": "As {player.name}",
-      "player_info_health": "HP: {player.health.current}/{player.health.max}",
+      "player_info_health": "Health: {player.health.current}/{player.health.max}",
       "world_info": "On {world.name}",
-      "pack": "Nuclear Tech: New Horizons"
+      "pack": "{pack.name}"
     }
   }
 }

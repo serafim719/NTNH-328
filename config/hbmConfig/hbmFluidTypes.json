@@ -8,7 +8,7 @@
     "f": 2,
     "r": 0,
     "symbol": "OXIDIZER",
-    "texture": "custom_water",
+    "texture": "water",
     "temperature": 20
   },
   "BROMINE_SOLUTION": {
@@ -20,7 +20,7 @@
     "f": 0,
     "r": 2,
     "symbol": "ACID",
-    "texture": "custom_water",
+    "texture": "water",
     "temperature": 20
   },
   "OXYGEN_GAS": {
@@ -32,7 +32,7 @@
     "f": 0,
     "r": 0,
     "symbol": "OXIDIZER",
-    "texture": "custom_gas",
+    "texture": "fluid_steam_flowing",
     "temperature": 20
   },
   "HYDROGEN_GAS": {
@@ -44,7 +44,19 @@
     "f": 4,
     "r": 0,
     "symbol": "NONE",
-    "texture": "custom_gas",
+    "texture": "water",
+    "temperature": 20
+  },
+  "HEMATITE_SOLUTION": {
+    "name": "Раствор гематита",
+    "id": 1004,
+    "color": 9118976,
+    "tint": 9118976,
+    "p": 1,
+    "f": 0,
+    "r": 1,
+    "symbol": "ACID",
+    "texture": "water",
     "temperature": 20
   }
 }

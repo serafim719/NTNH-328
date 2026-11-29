@@ -71,6 +71,13 @@
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "hbm:item.rp_c_20"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.oxy_plss",
+          "tag:10": {}
         }
       }
     }
@@ -108,13 +115,6 @@
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "hbm:tile.machine_stardar"
-        },
-        "4:10": {
-          "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "hbm:item.oxy_plss",
-          "tag:10": {}
         }
       },
       "taskID:8": "bq_standard:retrieval"

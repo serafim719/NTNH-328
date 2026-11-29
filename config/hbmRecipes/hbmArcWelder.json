@@ -419,7 +419,7 @@
       "inputs": [
         ["dict","plateSextupleStainlessSteel"],
         ["item","hbm:item.rp_f_20_1"],
-        ["dict","shellTitanium",2]
+        ["dict","shellTitanium",1]
       ],
       "output": ["hbm:item.rp_f_20_3"],
       "duration": 150,
@@ -427,9 +427,9 @@
     },
     {
       "inputs": [
-        ["dict","plateSextupleStainlessSteel",2],
+        ["dict","plateSextupleStainlessSteel",1],
         ["item","hbm:item.rp_f_20_3"],
-        ["dict","shellTitanium",3]
+        ["dict","shellTitanium",2]
       ],
       "output": ["hbm:item.rp_f_20_6"],
       "duration": 200,
@@ -437,9 +437,9 @@
     },
     {
       "inputs": [
-        ["dict","plateSextupleStainlessSteel",4],
+        ["dict","plateSextupleStainlessSteel",2],
         ["item","hbm:item.rp_f_20_6"],
-        ["dict","shellTitanium",6]
+        ["dict","shellTitanium",3]
       ],
       "fluid": ["OXYGEN",500],
       "output": ["hbm:item.rp_f_20_12"],

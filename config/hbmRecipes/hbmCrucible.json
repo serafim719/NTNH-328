@@ -32,12 +32,12 @@
       "frequency": 6,
       "icon": ["hbm:tile.stone_resource",1,3],
       "input": [
-        ["Malachite",144],
-        ["Flux",16]
+        ["Malachite",288],
+        ["Flux",72]
       ],
       "output": [
         ["Copper",72],
-        ["Slag",24]
+        ["Slag",72]
       ]
     },
     {

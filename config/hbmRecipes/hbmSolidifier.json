@@ -13,8 +13,8 @@
       "output": ["hbm:item.ingot_polymer"]
     },
     {
-      "input": ["REDMUD",450],
-      "output": ["minecraft:iron_ingot"]
+      "input": ["REDMUD",1000],
+      "output": ["hbm:item.chunk_ore",1,5]
     },
     {
       "input": ["REFORMGAS",170],
@@ -93,7 +93,7 @@
       "output": ["hbm:item.oil_tar",1,1]
     },
     {
-      "input": ["AQUEOUS_NICKEL",500],
+      "input": ["AQUEOUS_NICKEL",250],
       "output": ["hbm:item.nickel_salts"]
     },
     {

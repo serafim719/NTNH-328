@@ -41,6 +41,19 @@
       "key": {
         "type": "comp",
         "item": "hbm:item.circuit",
+        "meta": 12
+      },
+      "milestones": [
+        {
+          "amount": 128,
+          "payout": ["hbm:item.blueprints",1,0,"{pool:\"528.SEX\"}"]
+        }
+      ]
+    },
+    {
+      "key": {
+        "type": "comp",
+        "item": "hbm:item.circuit",
         "meta": 27
       },
       "milestones": [
@@ -60,6 +73,19 @@
         {
           "amount": 512,
           "payout": ["hbm:item.blueprints",1,0,"{pool:\"528.gasar\"}"]
+        }
+      ]
+    },
+    {
+      "key": {
+        "type": "comp",
+        "item": "hbm:item.circuit",
+        "meta": 19
+      },
+      "milestones": [
+        {
+          "amount": 256,
+          "payout": ["hbm:item.blueprints",1,0,"{pool:\"528.NEE\"}"]
         }
       ]
     },

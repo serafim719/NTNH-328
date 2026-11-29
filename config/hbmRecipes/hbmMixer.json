@@ -86,17 +86,6 @@
       ]
     },
     {
-      "outputType": "ETHANOL",
-      "recipes": [
-        {
-          "duration": 30,
-          "outputAmount": 450,
-          "input1": ["CHLOROETHANE",250],
-          "input2": ["REDMUD",300]
-        }
-      ]
-    },
-    {
       "outputType": "CBENZ",
       "recipes": [
         {
@@ -194,6 +183,17 @@
           "outputAmount": 1000,
           "input1": ["BRINE",250],
           "solidInput": ["dict","dustNickel"]
+        }
+      ]
+    },
+    {
+      "outputType": "HEMATITE_SOLUTION",
+      "recipes": [
+        {
+          "duration": 80,
+          "outputAmount": 1000,
+          "input1": ["BRINE",250],
+          "solidInput": ["item","hbm:tile.stone_resource",1,2]
         }
       ]
     },
@@ -400,14 +400,14 @@
       "recipes": [
         {
           "duration": 40,
-          "outputAmount": 200,
-          "input1": ["SODIUM_ALUMINATE",150],
-          "solidInput": ["dict","dustFluorite",3]
+          "outputAmount": 1000,
+          "input1": ["SODIUM_ALUMINATE",1200],
+          "solidInput": ["dict","dustFluorite",1]
         },
         {
           "duration": 40,
-          "outputAmount": 300,
-          "input1": ["SODIUM_ALUMINATE",150],
+          "outputAmount": 1700,
+          "input1": ["SODIUM_ALUMINATE",1000],
           "solidInput": ["item","hbm:item.chunk_ore",1,2]
         }
       ]
@@ -439,8 +439,9 @@
       "recipes": [
         {
           "duration": 80,
-          "outputAmount": 300,
-          "input1": ["LYE",50],
+          "outputAmount": 1000,
+          "input1": ["LYE",500],
+          "input2": ["WATER",1000],
           "solidInput": ["item","hbm:tile.stone_resource",1,5]
         }
       ]
@@ -629,7 +630,7 @@
         {
           "duration": 100,
           "outputAmount": 100,
-          "input1": ["WATER",100],
+          "input1": ["WATER",500],
           "solidInput": ["item","hbm:item.powder_ash"]
         }
       ]

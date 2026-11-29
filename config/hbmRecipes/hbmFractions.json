@@ -23,8 +23,8 @@
     },
     {
       "input": "BAUXITE_SOLUTION",
-      "output1": ["REDMUD",50],
-      "output2": ["SODIUM_ALUMINATE",50]
+      "output1": ["REDMUD",20],
+      "output2": ["SODIUM_ALUMINATE",60]
     },
     {
       "input": "REFORMATE",

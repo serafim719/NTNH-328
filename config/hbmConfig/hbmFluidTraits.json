@@ -2415,6 +2415,12 @@
   "ARGON": {
     "gaseous": {}
   },
+  "HEMATITE_SOLUTION": {
+    "liquid": {},
+    "corrosive": {
+      "rating": 1
+    }
+  },
   "NEON": {
     "gaseous": {}
   },
