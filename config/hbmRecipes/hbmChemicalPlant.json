@@ -41,7 +41,7 @@
         ["PEROXIDE",1000]
       ],
       "outputFluid": [
-        ["OXYGEN_GAS",500],
+        ["OXYGEN",100],
         ["WATER",500]
       ],
       "outputItem": [
