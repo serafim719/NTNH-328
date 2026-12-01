@@ -5,6 +5,8 @@ backups_before_restore/
 bettercrashes-stackdeobfuscator-methods.csv
 config/AppliedEnergistics2/recipes/items.csv
 config/guidenh/structures/*
+config/hbmConfig/_*
+config/hbmRecipes/_*
 config/Identity
 config/JustEnoughCalculation/record.json
 config/lanupnp-data.cfg
