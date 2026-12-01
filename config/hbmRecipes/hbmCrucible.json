@@ -172,10 +172,12 @@
       "icon": ["hbm:item.ingot_stainless"],
       "input": [
         ["Steel",16],
-        ["NickelPure",8]
+        ["NickelPure",8],
+        ["Flux",8]
       ],
       "output": [
-        ["StainlessSteel",16]
+        ["StainlessSteel",16],
+        ["Slag",16]
       ]
     }
   ]

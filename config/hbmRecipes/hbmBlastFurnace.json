@@ -188,11 +188,12 @@
     {
       "name": "blast.stainless",
       "inputItem": [
-        ["dict","ingotSteel",2],
+        ["dict","ingotSteel",3],
         ["dict","ingotNickelPure"]
       ],
       "outputItem": [
-        ["single",["hbm:item.ingot_stainless",2]]
+        ["single",["hbm:item.ingot_stainless",3]],
+        ["single",["hbm:item.ingot_raw",1,41]]
       ],
       "duration": 400,
       "power": 0

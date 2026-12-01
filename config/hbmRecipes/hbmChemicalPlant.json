@@ -1216,8 +1216,8 @@
         ["AQUEOUS_COPPER",500]
       ],
       "outputItem": [
-        ["single",["hbm:item.powder_nickel",2]],
-        ["single",["hbm:item.powder_copper",1]]
+        ["single",["hbm:item.powder_nickel",1]],
+        ["single",["hbm:item.powder_copper",2]]
       ],
       "outputFluid": [
         ["COPPERSULFATE",200]
@@ -1232,12 +1232,9 @@
         ["HEMATITE_SOLUTION",500]
       ],
       "outputItem": [
-        ["single",["hbm:item.powder_nickel",3]],
-        ["single",["hbm:item.powder_iron",2]],
+        ["single",["hbm:item.powder_nickel",1]],
+        ["single",["hbm:item.powder_iron",4]],
         ["single",["hbm:item.powder_cobalt",1]]
-      ],
-      "outputFluid": [
-        ["WATER",500]
       ],
       "duration": 50,
       "power": 100,
