@@ -10,8 +10,7 @@
         ["dict","ingotRubber",16]
       ],
       "inputFluid": [
-        ["PERFLUOROMETHYL_COLD",4000],
-        ["ELBOWGREASE",4000]
+        ["PERFLUOROMETHYL_COLD",4000]
       ],
       "outputItem": [
         [
@@ -35,7 +34,6 @@
       ],
       "inputFluid": [
         ["PERFLUOROMETHYL_COLD",4000],
-        ["ELBOWGREASE",4000],
         ["BROMINE_SOLUTION",1000]
       ],
       "outputItem": [
@@ -86,8 +84,7 @@
       ],
       "inputFluid": [
         ["HELIUM4",4000,2],
-        ["FLUORINE",2000,2],
-        ["POLYTHYLENE",1000,2]
+        ["FLUORINE",2000,2]
       ],
       "outputItem": [
        [

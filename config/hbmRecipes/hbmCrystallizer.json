@@ -3839,7 +3839,7 @@
     },
     {
       "duration": 600,
-      "fluid": ["COPPERSULFATE",350],
+      "fluid": ["COPPERSULFATE",400],
       "input": ["dict","ingotMalachite"],
       "output": ["hbm:item.crystal_copper"],
       "productivity": 0.10000000149011612
@@ -8194,7 +8194,7 @@
     {
       "duration": 600,
       "fluid": ["NITRIC_ACID",500],
-      "input": ["item","hbm:item.nickel_salts"],
+      "input": ["item","hbm:item.nickel_salts",2],
       "output": ["hbm:item.crystal_nickel"],
       "productivity": 0.0
     },

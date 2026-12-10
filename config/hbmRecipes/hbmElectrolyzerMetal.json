@@ -127,7 +127,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,2844],
-      "output1": ["Tantalum",1152],
+      "output1": ["Zirconium",1152],
       "byproducts": [
         ["hbm:item.bedrock_ore",1,3356]
       ],
@@ -135,7 +135,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3356],
-      "output1": ["Tantalum",288],
+      "output1": ["Zirconium",288],
       "duration": 20
     },
     {
@@ -216,8 +216,25 @@
       "input": ["item","hbm:item.bedrock_ore",1,2868],
       "output1": ["Slag",144],
       "byproducts": [
-        ["hbm:item.bedrock_ore_fragment",64,401],
+        ["hbm:item.bedrock_ore_fragment",64,1702],
         ["hbm:item.bedrock_ore",1,3380]
+      ],
+      "duration": 20
+    },
+    {
+      "input": ["item","hbm:item.bedrock_ore",1,2842],
+      "output1": ["Slag",144],
+      "byproducts": [
+        ["hbm:item.bedrock_ore_fragment",64,2902],
+        ["hbm:item.bedrock_ore",1,3354]
+      ],
+      "duration": 20
+    },
+    {
+      "input": ["item","hbm:item.bedrock_ore",1,3354],
+      "output1": ["Slag",144],
+      "byproducts": [
+        ["hbm:item.bedrock_ore_fragment",36,2902]
       ],
       "duration": 20
     },
@@ -225,7 +242,7 @@
       "input": ["item","hbm:item.bedrock_ore",1,3380],
       "output1": ["Slag",144],
       "byproducts": [
-        ["hbm:item.bedrock_ore_fragment",36,401]
+        ["hbm:item.bedrock_ore_fragment",36,1702]
       ],
       "duration": 20
     },
@@ -459,7 +476,7 @@
       "input": ["item","hbm:item.bedrock_ore",1,2862],
       "output1": ["Slag",144],
       "byproducts": [
-        ["hbm:item.bedrock_ore_fragment",64,1701],
+        ["hbm:item.bedrock_ore_fragment",64,600],
         ["hbm:item.bedrock_ore",1,3374]
       ],
       "duration": 20
@@ -468,7 +485,7 @@
       "input": ["item","hbm:item.bedrock_ore",1,3374],
       "output1": ["Slag",144],
       "byproducts": [
-        ["hbm:item.bedrock_ore_fragment",36,1701]
+        ["hbm:item.bedrock_ore_fragment",36,600]
       ],
       "duration": 20
     },
@@ -796,19 +813,6 @@
         ["hbm:item.powder_lithium_tiny",3]
       ],
       "duration": 600
-    },
-    {
-      "input": ["item","hbm:item.bedrock_ore",1,2842],
-      "output1": ["NickelPure",1152],
-      "byproducts": [
-        ["hbm:item.bedrock_ore",1,3354]
-      ],
-      "duration": 20
-    },
-    {
-      "input": ["item","hbm:item.bedrock_ore",1,3354],
-      "output1": ["NickelPure",288],
-      "duration": 20
     },
     {
       "input": ["item","hbm:item.crystal_tungsten"],

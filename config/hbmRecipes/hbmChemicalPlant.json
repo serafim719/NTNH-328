@@ -520,7 +520,7 @@
       "inputFluid": [
         ["AROMATICS",1000,2],
         ["SULFURIC_ACID",1000,2],
-        ["PETROLEUM",1000,2]
+        ["PETROLEUM",1000,1]
       ],
       "outputItem": [
         ["single",["hbm:item.ingot_bakelite"]]
@@ -644,6 +644,25 @@
       ],
       "outputFluid": [
         ["ARGON",950]
+      ],
+      "duration": 200,
+      "power": 5000,
+      "named": true
+    },
+    {
+      "name": "Выращивание кристаллов GaAs Z",
+      "inputItem": [
+        ["dict","ingotArsenic",1],
+        ["dict","ingotGallium",1]
+      ],
+      "inputFluid": [
+        ["KRYPTON",1000,3]
+      ],
+      "outputItem": [
+        ["single",["hbm:item.billet_gaas",4]]
+      ],
+      "outputFluid": [
+        ["KRYPTON",950]
       ],
       "duration": 200,
       "power": 5000,
@@ -1197,8 +1216,8 @@
       "name": "chem.osmiridiumdeath",
       "inputItem": [
         ["item","hbm:item.powder_paleogenite"],
-        ["item","hbm:item.ingot_gh336",64],
-        ["item","hbm:tile.block_bismuth",64]
+        ["item","hbm:item.ingot_gh336",4],
+        ["item","hbm:tile.block_bismuth",12]
       ],
       "inputFluid": [
         ["NMASS",2000,5],
@@ -1698,14 +1717,16 @@
     {
       "name": "FLUORINE",
       "inputItem": [
-        ["dict","dustFluorite"],
-        ["dict","dustSulfur"]
+        ["dict","dustFluorite"]
+      ],
+      "inputFluid": [
+        ["SULFURIC_ACID",500]
       ],
       "outputFluid": [
         ["FLUORINE",250]
       ],
-      "duration": 250,
-      "power": 500,
+      "duration": 40,
+      "power": 1000,
       "icon": ["hbm:item.fluid_icon",1,124]
     },
     {

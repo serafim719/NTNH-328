@@ -84,7 +84,7 @@
     {
       "name": "plsm.excircuit",
       "inputItem": [
-        ["item","hbm:item.circuit",12,9],
+        ["item","hbm:item.circuit",10,9],
         ["item","hbm:item.circuit",8,1],
         ["dict","ingotRubber",4]
       ],

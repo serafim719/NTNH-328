@@ -6,6 +6,14 @@
       "output": ["COALOIL",250]
     },
     {
+      "input": ["item","minecraft:packed_ice"],
+      "output": ["WATER",2000]
+    },
+    {
+      "input": ["item","minecraft:ice"],
+      "output": ["WATER",1000]
+    },
+    {
       "input": ["item","minecraft:obsidian"],
       "output": ["LAVA",500]
     },
@@ -18,52 +26,12 @@
       "output": ["BITUMEN",100]
     },
     {
-      "input": ["item","minecraft:netherrack"],
-      "output": ["LAVA",250]
-    },
-    {
-      "input": ["item","hbm:tile.plant_flower",1,4],
-      "output": ["ETHANOL",50]
-    },
-    {
-      "input": ["dict","gemCoal"],
-      "output": ["COALOIL",250]
-    },
-    {
-      "input": ["dict","ingotLead"],
-      "output": ["LEAD",100]
-    },
-    {
-      "input": ["item","minecraft:melon"],
-      "output": ["ETHANOL",100]
-    },
-    {
-      "input": ["item","minecraft:ender_pearl"],
-      "output": ["ENDERJUICE",100]
-    },
-    {
-      "input": ["item","minecraft:tallgrass",1,2],
-      "output": ["SEEDSLURRY",100]
-    },
-    {
-      "input": ["item","minecraft:snowball"],
-      "output": ["WATER",125]
-    },
-    {
-      "input": ["item","minecraft:vine"],
-      "output": ["SEEDSLURRY",100]
-    },
-    {
-      "input": ["item","minecraft:packed_ice"],
-      "output": ["WATER",2000]
-    },
-    {
-      "input": ["item","minecraft:ice"],
-      "output": ["WATER",1000]
-    },
-    {
       "input": ["dict","coaltar"],
       "output": ["BITUMEN",50]
+    },
+    {
+      "input": ["item","minecraft:netherrack"],
+      "output": ["LAVA",250]
     },
     {
       "input": ["dict","cobblestone"],
@@ -82,6 +50,10 @@
       "output": ["MUG",100]
     },
     {
+      "input": ["item","hbm:tile.plant_flower",1,4],
+      "output": ["ETHANOL",50]
+    },
+    {
       "input": ["dict","dustLead"],
       "output": ["LEAD",100]
     },
@@ -92,6 +64,10 @@
     {
       "input": ["item","hbm:item.flesh"],
       "output": ["BLOOD",100]
+    },
+    {
+      "input": ["dict","gemCoal"],
+      "output": ["COALOIL",250]
     },
     {
       "input": ["item","hbm:item.glyphid_gland_empty"],
@@ -110,20 +86,44 @@
       "output": ["BIOGAS",125]
     },
     {
+      "input": ["dict","ingotLead"],
+      "output": ["LEAD",100]
+    },
+    {
+      "input": ["item","minecraft:melon"],
+      "output": ["ETHANOL",100]
+    },
+    {
       "input": ["dict","cracktar"],
       "output": ["BITUMEN",100]
+    },
+    {
+      "input": ["item","minecraft:ender_pearl"],
+      "output": ["ENDERJUICE",100]
     },
     {
       "input": ["dict","stone"],
       "output": ["LAVA",250]
     },
     {
+      "input": ["item","minecraft:tallgrass",1,2],
+      "output": ["SEEDSLURRY",100]
+    },
+    {
       "input": ["item","hbm:item.ingot_osmiridium"],
       "output": ["ETHANOL",24000]
     },
     {
+      "input": ["item","minecraft:snowball"],
+      "output": ["WATER",125]
+    },
+    {
       "input": ["dict","hbmFishRaw"],
       "output": ["FISHOIL",100]
+    },
+    {
+      "input": ["item","minecraft:vine"],
+      "output": ["SEEDSLURRY",100]
     },
     {
       "input": ["dict","blockLead"],

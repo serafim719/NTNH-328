@@ -26,6 +26,10 @@
       "output": ["hbm:item.ore_enriched",1,4]
     },
     {
+      "input": ["hbm:tile.stone_resource",1,3],
+      "output": ["hbm:item.chunk_ore",4,1]
+    },
+    {
       "input": ["hbm:item.ore_seared",1,14],
       "output": ["hbm:item.ore_enriched",1,14]
     },

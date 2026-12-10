@@ -145,7 +145,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5377],
-      "fluid": [["Zinc",144]]
+      "fluid": [["Lead",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6401],
@@ -683,8 +683,8 @@
       "fluid": [["Iron",144]]
     },
     {
-      "input": ["item","hbm:item.bedrock_ore",1,4366],
-      "fluid": [["NickelPure",216]]
+      "input": ["item","hbm:item.bedrock_ore",1,6414],
+      "fluid": [["NickelPure",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5390]
@@ -1179,10 +1179,6 @@
       "solid": ["hbm:item.bedrock_ore",4,6170]
     },
     {
-      "input": ["item","hbm:item.bedrock_ore",1,2842],
-      "fluid": [["NickelPure",720]]
-    },
-    {
       "input": ["item","hbm:item.bedrock_ore",1,3354],
       "fluid": [["NickelPure",144]]
     },
@@ -1195,7 +1191,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6426],
-      "fluid": [["Gallium",72]]
+      "fluid": [["NickelPure",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3611],
@@ -1267,23 +1263,23 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,2844],
-      "fluid": [["Tantalum",720]]
+      "fluid": [["Zirconium",720]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3356],
-      "fluid": [["Tantalum",144]]
+      "fluid": [["Zirconium",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,4380],
-      "fluid": [["Lanthanum",216]]
+      "fluid": [["Niobium",216]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5404],
-      "fluid": [["Niobium",144]]
+      "fluid": [["Tantalum",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6428],
-      "fluid": [["Strontium",72]]
+      "fluid": [["Gallium",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3613],
@@ -1705,12 +1701,8 @@
       "input": ["item","hbm:item.bedrock_ore",1,4390]
     },
     {
-      "input": ["item","hbm:item.bedrock_ore",1,5414],
-      "fluid": [["NickelPure",144]]
-    },
-    {
       "input": ["item","hbm:item.bedrock_ore",1,6438],
-      "fluid": [["Sodium",72]]
+      "fluid": [["NickelPure",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3623],
@@ -1798,7 +1790,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6440],
-      "fluid": [["Lanthanum",72]]
+      "fluid": [["Tantalum",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3625],
@@ -1834,7 +1826,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,4393],
-      "fluid": [["Uranium238",216]]
+      "fluid": [["Thorium232",216]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5417],
@@ -1881,7 +1873,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5418],
-      "fluid": [["Gallium",144]]
+      "fluid": [["Copper",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6442],
@@ -2180,7 +2172,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5425],
-      "fluid": [["Zinc",144]]
+      "fluid": [["Tungsten",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6449],
@@ -2223,7 +2215,7 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5426],
-      "fluid": [["Tantalum",144]]
+      "fluid": [["Lanthanum",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6450],
@@ -2263,15 +2255,15 @@
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,4403],
-      "fluid": [["Neptunium237",216]]
+      "fluid": [["Plutonium",216]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,5427],
-      "fluid": [["Radium226",144]]
+      "fluid": [["Technetium99",144]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6451],
-      "fluid": [["Technetium99",72]]
+      "fluid": [["Neptunium237",72]]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,3636],

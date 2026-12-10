@@ -133,16 +133,16 @@
     {
       "input": ["item","hbm:item.crystal_nickel"],
       "output": [
+        ["hbm:item.powder_nickel",2],
         ["hbm:item.powder_nickel",1],
-        ["hbm:item.powder_nickel",1],
-        ["hbm:item.powder_iron",1],
-        ["hbm:item.powder_cobalt"]
+        ["hbm:item.powder_iron",2],
+        ["hbm:item.powder_sodium",2]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,2076],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300],
+        ["hbm:item.bedrock_ore_fragment",18,4000],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
@@ -240,15 +240,15 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2868],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401],
-        ["hbm:item.bedrock_ore_fragment",18,401],
+        ["hbm:item.bedrock_ore_fragment",18,1702],
+        ["hbm:item.bedrock_ore_fragment",18,1702],
         ["hbm:item.bedrock_ore",1,3380]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,820],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401]
+        ["hbm:item.bedrock_ore_fragment",18,1702]
       ]
     },
     {
@@ -438,7 +438,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6438],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,1100],
+        ["hbm:item.bedrock_ore_fragment",3,2800],
         ["hbm:item.bedrock_ore",1,3366]
       ]
     },
@@ -476,7 +476,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2606],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701],
+        ["hbm:item.bedrock_ore_fragment",18,600],
         ["hbm:item.bedrock_ore",1,3374]
       ]
     },
@@ -864,7 +864,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2074],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800],
+        ["hbm:item.bedrock_ore_fragment",18,2902],
         ["hbm:item.bedrock_ore",1,3354]
       ]
     },
@@ -933,7 +933,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5377],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,3000],
+        ["hbm:item.bedrock_ore_fragment",6,8200],
         ["hbm:item.bedrock_ore",1,3329]
       ]
     },
@@ -1204,7 +1204,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2612],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401],
+        ["hbm:item.bedrock_ore_fragment",18,1702],
         ["hbm:item.bedrock_ore",1,3380]
       ]
     },
@@ -1395,7 +1395,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,4398],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,600],
+        ["hbm:item.bedrock_ore_fragment",9,1701],
         ["hbm:item.bedrock_ore",1,3374]
       ]
     },
@@ -1496,7 +1496,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,4393],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,9238],
+        ["hbm:item.bedrock_ore_fragment",9,9032],
         ["hbm:item.bedrock_ore",1,3369]
       ]
     },
@@ -1600,7 +1600,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6440],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,5700],
+        ["hbm:item.bedrock_ore_fragment",3,7300],
         ["hbm:item.bedrock_ore",1,3368]
       ]
     },
@@ -1998,7 +1998,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1564],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300],
+        ["hbm:item.bedrock_ore_fragment",18,4000],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
@@ -2056,7 +2056,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5395],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,1430],
+        ["hbm:item.bedrock_ore_fragment",6,1702],
         ["hbm:item.bedrock_ore",1,3347]
       ]
     },
@@ -2253,7 +2253,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2094],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701],
+        ["hbm:item.bedrock_ore_fragment",18,600],
         ["hbm:item.bedrock_ore",1,3374]
       ]
     },
@@ -2551,7 +2551,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,4403],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,9337],
+        ["hbm:item.bedrock_ore_fragment",9,9400],
         ["hbm:item.bedrock_ore",1,3379]
       ]
     },
@@ -2574,7 +2574,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6451],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,4399],
+        ["hbm:item.bedrock_ore_fragment",3,9337],
         ["hbm:item.bedrock_ore",1,3379]
       ]
     },
@@ -2604,7 +2604,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1562],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800],
+        ["hbm:item.bedrock_ore_fragment",18,2902],
         ["hbm:item.bedrock_ore",1,3354]
       ]
     },
@@ -2818,7 +2818,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5404],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,4100],
+        ["hbm:item.bedrock_ore_fragment",6,7300],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
@@ -2878,7 +2878,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2100],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401],
+        ["hbm:item.bedrock_ore_fragment",18,1702],
         ["hbm:item.bedrock_ore",1,3380]
       ]
     },
@@ -3648,7 +3648,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1052],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300]
+        ["hbm:item.bedrock_ore_fragment",18,4000]
       ]
     },
     {
@@ -4019,7 +4019,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5414],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,2800],
+        ["hbm:item.bedrock_ore_fragment",6,2903],
         ["hbm:item.bedrock_ore",1,3366]
       ]
     },
@@ -4056,7 +4056,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1582],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701],
+        ["hbm:item.bedrock_ore_fragment",18,600],
         ["hbm:item.bedrock_ore",1,3374]
       ]
     },
@@ -4368,7 +4368,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1050],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800]
+        ["hbm:item.bedrock_ore_fragment",18,2902]
       ]
     },
     {
@@ -4634,15 +4634,15 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2844],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300],
-        ["hbm:item.bedrock_ore_fragment",18,7300],
+        ["hbm:item.bedrock_ore_fragment",18,4000],
+        ["hbm:item.bedrock_ore_fragment",18,4000],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,796],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300]
+        ["hbm:item.bedrock_ore_fragment",18,4000]
       ]
     },
     {
@@ -4739,7 +4739,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1588],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401],
+        ["hbm:item.bedrock_ore_fragment",18,1702],
         ["hbm:item.bedrock_ore",1,3380]
       ]
     },
@@ -4846,7 +4846,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6414],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,1701],
+        ["hbm:item.bedrock_ore_fragment",3,2800],
         ["hbm:item.bedrock_ore",1,3342]
       ]
     },
@@ -4860,7 +4860,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,4366],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,2800],
+        ["hbm:item.bedrock_ore_fragment",9,1701],
         ["hbm:item.bedrock_ore",1,3342]
       ]
     },
@@ -5410,15 +5410,15 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2842],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800],
-        ["hbm:item.bedrock_ore_fragment",18,2800],
+        ["hbm:item.bedrock_ore_fragment",18,2902],
+        ["hbm:item.bedrock_ore_fragment",18,2902],
         ["hbm:item.bedrock_ore",1,3354]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,794],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800]
+        ["hbm:item.bedrock_ore_fragment",18,2902]
       ]
     },
     {
@@ -5471,7 +5471,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5418],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,3100],
+        ["hbm:item.bedrock_ore_fragment",6,2900],
         ["hbm:item.bedrock_ore",1,3370]
       ]
     },
@@ -5683,7 +5683,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2588],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,7300],
+        ["hbm:item.bedrock_ore_fragment",18,4000],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
@@ -5785,14 +5785,14 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,4371],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,8001],
+        ["hbm:item.bedrock_ore_fragment",9,1430],
         ["hbm:item.bedrock_ore",1,3347]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,6419],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,1702],
+        ["hbm:item.bedrock_ore_fragment",3,8001],
         ["hbm:item.bedrock_ore",1,3347]
       ]
     },
@@ -5822,7 +5822,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5428],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,1702],
+        ["hbm:item.bedrock_ore_fragment",6,401],
         ["hbm:item.bedrock_ore",1,3380]
       ]
     },
@@ -6090,7 +6090,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1070],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701]
+        ["hbm:item.bedrock_ore_fragment",18,600]
       ]
     },
     {
@@ -6219,7 +6219,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5425],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,3000],
+        ["hbm:item.bedrock_ore_fragment",6,7400],
         ["hbm:item.bedrock_ore",1,3377]
       ]
     },
@@ -6444,7 +6444,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5427],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,8826],
+        ["hbm:item.bedrock_ore_fragment",6,4399],
         ["hbm:item.bedrock_ore",1,3379]
       ]
     },
@@ -6499,7 +6499,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2586],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,2800],
+        ["hbm:item.bedrock_ore_fragment",18,2902],
         ["hbm:item.bedrock_ore",1,3354]
       ]
     },
@@ -6592,7 +6592,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,5426],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",6,7300],
+        ["hbm:item.bedrock_ore_fragment",6,5700],
         ["hbm:item.bedrock_ore",1,3378]
       ]
     },
@@ -6800,14 +6800,14 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6428],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,3800],
+        ["hbm:item.bedrock_ore_fragment",3,3100],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,4380],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",9,5700],
+        ["hbm:item.bedrock_ore_fragment",9,4100],
         ["hbm:item.bedrock_ore",1,3356]
       ]
     },
@@ -6858,7 +6858,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,1076],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,401]
+        ["hbm:item.bedrock_ore_fragment",18,1702]
       ]
     },
     {
@@ -7063,15 +7063,15 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,2862],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701],
-        ["hbm:item.bedrock_ore_fragment",18,1701],
+        ["hbm:item.bedrock_ore_fragment",18,600],
+        ["hbm:item.bedrock_ore_fragment",18,600],
         ["hbm:item.bedrock_ore",1,3374]
       ]
     },
     {
       "input": ["item","hbm:item.bedrock_ore",1,814],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",18,1701]
+        ["hbm:item.bedrock_ore_fragment",18,600]
       ]
     },
     {
@@ -7406,7 +7406,7 @@
     {
       "input": ["item","hbm:item.bedrock_ore",1,6426],
       "output": [
-        ["hbm:item.bedrock_ore_fragment",3,3100],
+        ["hbm:item.bedrock_ore_fragment",3,2800],
         ["hbm:item.bedrock_ore",1,3354]
       ]
     },

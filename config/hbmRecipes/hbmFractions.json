@@ -42,11 +42,6 @@
       "output2": ["COLLOID",50]
     },
     {
-      "input": "CONGLOMERA",
-      "output1": ["BRINE",25],
-      "output2": ["AQUEOUS_NICKEL",75]
-    },
-    {
       "input": "HGAS",
       "output1": ["CHLOROMETHANE",25],
       "output2": ["CHLORINE",85]

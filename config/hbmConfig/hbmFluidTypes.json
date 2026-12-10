@@ -10,53 +10,5 @@
     "symbol": "OXIDIZER",
     "texture": "water",
     "temperature": 20
-  },
-  "BROMINE_SOLUTION": {
-    "name": "Раствор брома",
-    "id": 1001,
-    "color": 10824234,
-    "tint": 10824234,
-    "p": 1,
-    "f": 0,
-    "r": 2,
-    "symbol": "ACID",
-    "texture": "water",
-    "temperature": 20
-  },
-  "OXYGEN_GAS": {
-    "name": "Газообразный кислород",
-    "id": 1002,
-    "color": 14807039,
-    "tint": 10079487,
-    "p": 0,
-    "f": 0,
-    "r": 0,
-    "symbol": "OXIDIZER",
-    "texture": "fluid_steam_flowing",
-    "temperature": 20
-  },
-  "HYDROGEN_GAS": {
-    "name": "Газообразный водород",
-    "id": 1003,
-    "color": 15780595,
-    "tint": 15780595,
-    "p": 0,
-    "f": 4,
-    "r": 0,
-    "symbol": "NONE",
-    "texture": "water",
-    "temperature": 20
-  },
-  "HEMATITE_SOLUTION": {
-    "name": "Раствор гематита",
-    "id": 1004,
-    "color": 9118976,
-    "tint": 9118976,
-    "p": 1,
-    "f": 0,
-    "r": 1,
-    "symbol": "ACID",
-    "texture": "water",
-    "temperature": 20
   }
 }

@@ -7,6 +7,12 @@
       "output2": ["CHLORINE",10]
     },
     {
+      "input": "XYLENE",
+      "acid": ["CCL",60],
+      "output1": ["REFORMGAS",100],
+      "output2": ["CHLOROMETHANE",50]
+    },
+    {
       "input": "UNSATURATEDS",
       "acid": ["NONE",0],
       "output1": ["AROMATICS",70],
@@ -17,12 +23,6 @@
       "acid": ["UNSATURATEDS",60],
       "output1": ["CBENZ",70],
       "output2": ["CHLOROMETHANE",10]
-    },
-    {
-      "input": "XYLENE",
-      "acid": ["CCL",60],
-      "output1": ["REFORMGAS",100],
-      "output2": ["CHLOROMETHANE",50]
     },
     {
       "input": "CHLOROMETHANE",

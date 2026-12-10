@@ -276,7 +276,7 @@
     {
       "name": "ass.excircuit",
       "inputItem": [
-        ["item","hbm:item.circuit",12,9],
+        ["item","hbm:item.circuit",10,9],
         ["item","hbm:item.circuit",8,1],
         ["dict","ingotRubber",4]
       ],
@@ -1301,7 +1301,7 @@
       "name": "ass.acidizer",
       "inputItem": [
         ["item","hbm:item.item_expensive",4,1],
-        ["dict","plateStainlessSteel",24],
+        ["dict","shellStainlessSteel",6],
         ["item","hbm:item.motor_desh",2],
         ["item","hbm:item.item_expensive",1,2]
       ],
@@ -1453,7 +1453,7 @@
       "name": "ass.atmo_vent",
       "inputItem": [
         ["item","hbm:item.item_expensive",4],
-        ["dict","plateStainlessSteel",4],
+        ["dict","ntmpipeStainlessSteel",4],
         ["item","hbm:item.shell",4,1300],
         ["item","hbm:tile.concrete_smooth",32],
         ["item","hbm:item.turbine_titanium",3]
@@ -2427,7 +2427,7 @@
         ["item","hbm:item.item_expensive",6,3],
         ["item","hbm:item.item_expensive",4,10],
         ["dict","ingotGraphite",16],
-        ["dict","plateStainlessSteel",16],
+        ["dict","ntmpipeStainlessSteel",12],
         ["dict","anyConcrete",64],
         ["item","hbm:item.item_expensive",4,2]
       ],
@@ -12117,7 +12117,7 @@
         ["item","hbm:tile.concrete_smooth",64],
         ["item","hbm:tile.steel_scaffold",64],
         ["item","hbm:tile.machine_condenser",48],
-        ["dict","plateStainlessSteel",24]
+        ["dict","ntmpipeStainlessSteel",12]
       ],
       "outputItem": [
         ["single",["hbm:tile.machine_tower_large"]]
@@ -12159,7 +12159,7 @@
       "inputItem": [
         ["item","hbm:item.item_expensive",4],
         ["dict","plateTripleCopper",4],
-        ["dict","plateStainlessSteel",8]
+        ["dict","ntmpipeStainlessSteel",4]
       ],
       "outputItem": [
         ["single",["hbm:tile.heater_heatex"]]

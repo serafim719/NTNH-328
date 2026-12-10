@@ -183,12 +183,24 @@
           "outputAmount": 1000,
           "input1": ["BRINE",250],
           "solidInput": ["dict","dustNickel"]
+        },
+        {
+          "duration": 80,
+          "outputAmount": 1000,
+          "input1": ["CONGLOMERA",500],
+          "solidInput": ["dict","dustNickel"]
         }
       ]
     },
     {
       "outputType": "HEMATITE_SOLUTION",
       "recipes": [
+        {
+          "duration": 80,
+          "outputAmount": 1000,
+          "input1": ["CONGLOMERA",500],
+          "solidInput": ["item","hbm:tile.stone_resource",1,2]
+        },
         {
           "duration": 80,
           "outputAmount": 1000,
@@ -537,7 +549,7 @@
         {
           "duration": 70,
           "outputAmount": 1000,
-          "input1": ["AQUEOUS_NICKEL",250],
+          "input1": ["BRINE",250],
           "solidInput": ["item","hbm:tile.stone_resource",1,6]
         }
       ]
@@ -687,6 +699,12 @@
           "duration": 80,
           "outputAmount": 1000,
           "input1": ["BRINE",250],
+          "solidInput": ["item","hbm:item.chunk_ore",1,1]
+        },
+        {
+          "duration": 80,
+          "outputAmount": 1000,
+          "input1": ["CONGLOMERA",500],
           "solidInput": ["item","hbm:item.chunk_ore",1,1]
         }
       ]

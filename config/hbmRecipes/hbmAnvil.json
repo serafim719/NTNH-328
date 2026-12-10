@@ -867,11 +867,11 @@
     },
     {
       "inputs": [
-        ["dict","ingotAnyPlastic",4],
-        ["dict","ingotCopper",8],
+        ["dict","ingotAnyPlastic",32],
+        ["dict","plateTripleCopper",8],
         ["dict","plateSteel",8],
-        ["item","hbm:item.coil_tungsten",8],
-        ["item","hbm:item.circuit",1,9]
+        ["item","hbm:item.coil_tungsten",32],
+        ["item","hbm:item.circuit",4,9]
       ],
       "outputs": [
         ["hbm:tile.heater_electric",1.0]
@@ -884,7 +884,7 @@
       "inputs": [
         ["item","hbm:item.item_expensive",4],
         ["dict","plateTripleCopper",4],
-        ["dict","plateStainlessSteel",8]
+        ["dict","ntmpipeStainlessSteel",4]
       ],
       "outputs": [
         ["hbm:tile.heater_heatex",1.0]
@@ -1113,7 +1113,7 @@
         ["item","hbm:tile.concrete_smooth",128],
         ["item","hbm:tile.steel_scaffold",64],
         ["item","hbm:tile.machine_condenser",48],
-        ["dict","plateStainlessSteel",24]
+        ["dict","ntmpipeStainlessSteel",12]
       ],
       "outputs": [
         ["hbm:tile.machine_tower_large",1.0]
@@ -1167,9 +1167,8 @@
     },
     {
       "inputs": [
-        ["dict","shellSteel",6],
-        ["dict","plateStainlessSteel",8],
-        ["item","hbm:tile.concrete_smooth",4],
+        ["dict","shellStainlessSteel",8],
+        ["item","hbm:tile.concrete_smooth",32],
         ["item","hbm:tile.heater_heatex"]
       ],
       "outputs": [
@@ -1182,7 +1181,7 @@
     {
       "inputs": [
         ["item","hbm:item.item_expensive",4.0],
-        ["dict","plateStainlessSteel",4],
+        ["dict","ntmpipeStainlessSteel",4],
         ["item","hbm:item.shell",4,1300],
         ["item","hbm:tile.concrete_smooth",32],
         ["item","hbm:item.turbine_titanium",3]
@@ -3247,6 +3246,28 @@
       "tierLower": 1,
       "tierUpper": -1,
       "overlay": "RECYCLING"
+    },
+    {
+      "inputs": [
+        ["dict","plateStainlessSteel",4]
+      ],
+      "outputs": [
+        ["hbm:item.shell",1,24001,1.0]
+      ],
+      "tierLower": 1,
+      "tierUpper": -1,
+      "overlay": "SMITHING"
+    },
+    {
+      "inputs": [
+        ["dict","plateStainlessSteel",3]
+      ],
+      "outputs": [
+        ["hbm:item.pipe",1,24001,1.0]
+      ],
+      "tierLower": 1,
+      "tierUpper": -1,
+      "overlay": "SMITHING"
     },
     {
       "inputs": [
